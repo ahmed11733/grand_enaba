@@ -1,0 +1,180 @@
+[03-Aug-2024 01:07:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[03-Aug-2024 01:08:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[03-Aug-2024 01:08:15 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[03-Aug-2024 01:08:15 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[03-Aug-2024 01:08:15 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[03-Aug-2024 01:08:15 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[03-Aug-2024 01:08:16 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[03-Aug-2024 01:08:16 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[07-Aug-2024 14:05:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[20-Aug-2024 02:59:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[20-Aug-2024 03:00:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[20-Aug-2024 03:00:44 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[20-Aug-2024 03:00:44 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[20-Aug-2024 03:00:44 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[20-Aug-2024 03:00:44 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[20-Aug-2024 03:00:44 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[20-Aug-2024 03:00:44 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[20-Aug-2024 03:04:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[20-Aug-2024 03:09:54 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[20-Aug-2024 03:09:54 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[20-Aug-2024 03:09:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[20-Aug-2024 03:09:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[20-Aug-2024 03:09:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[20-Aug-2024 03:09:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[20-Aug-2024 03:09:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[20-Aug-2024 03:09:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[20-Aug-2024 03:09:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[20-Aug-2024 03:09:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[20-Aug-2024 03:09:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[20-Aug-2024 03:09:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[20-Aug-2024 03:09:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[20-Aug-2024 03:09:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[20-Aug-2024 03:09:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[20-Aug-2024 03:09:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[20-Aug-2024 03:09:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[20-Aug-2024 03:09:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[20-Aug-2024 03:09:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[20-Aug-2024 03:09:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[20-Aug-2024 03:09:59 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[20-Aug-2024 03:09:59 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[20-Aug-2024 03:09:59 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[20-Aug-2024 03:09:59 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[20-Aug-2024 03:10:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[20-Aug-2024 03:10:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7
+[20-Aug-2024 03:10:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/enaba/public_html/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Kernel.php on line 7

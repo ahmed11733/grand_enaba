@@ -1,0 +1,21 @@
+[07-Aug-2024 14:05:26 UTC] PHP Fatal error:  Uncaught Error: Class "Route" not found in /home/enaba/public_html/routes/admin.php:15
+Stack trace:
+#0 /home/enaba/public_html/routes/web.php(5): include()
+#1 {main}
+  thrown in /home/enaba/public_html/routes/admin.php on line 15
+[07-Aug-2024 14:05:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Broadcast" not found in /home/enaba/public_html/routes/channels.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/routes/channels.php on line 16
+[07-Aug-2024 14:05:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/enaba/public_html/routes/api.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/routes/api.php on line 24
+[07-Aug-2024 14:05:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Artisan" not found in /home/enaba/public_html/routes/console.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/routes/console.php on line 17
+[15-Apr-2025 10:26:54 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/enaba/public_html/routes/api.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/routes/api.php on line 24

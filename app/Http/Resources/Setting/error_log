@@ -1,0 +1,4 @@
+[07-Aug-2024 14:05:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Resources\Json\JsonResource" not found in /home/enaba/public_html/app/Http/Resources/Setting/SettingResource.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Resources/Setting/SettingResource.php on line 8

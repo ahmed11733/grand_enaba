@@ -1,0 +1,176 @@
+[03-Aug-2024 01:07:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[03-Aug-2024 01:08:14 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[03-Aug-2024 01:08:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[03-Aug-2024 01:08:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[03-Aug-2024 01:08:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[03-Aug-2024 01:08:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[03-Aug-2024 01:08:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[03-Aug-2024 01:08:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[07-Aug-2024 14:05:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[20-Aug-2024 03:00:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[20-Aug-2024 03:00:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[20-Aug-2024 03:00:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[20-Aug-2024 03:00:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[20-Aug-2024 03:00:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[20-Aug-2024 03:00:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[20-Aug-2024 03:00:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[20-Aug-2024 03:04:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[20-Aug-2024 03:09:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[20-Aug-2024 03:09:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[20-Aug-2024 03:09:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[20-Aug-2024 03:09:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[20-Aug-2024 03:09:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[20-Aug-2024 03:09:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[20-Aug-2024 03:09:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[20-Aug-2024 03:09:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[20-Aug-2024 03:09:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[20-Aug-2024 03:09:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[20-Aug-2024 03:09:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[20-Aug-2024 03:09:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[20-Aug-2024 03:09:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[20-Aug-2024 03:09:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[20-Aug-2024 03:09:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[20-Aug-2024 03:09:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[20-Aug-2024 03:09:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[20-Aug-2024 03:09:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[20-Aug-2024 03:09:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[20-Aug-2024 03:09:59 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[20-Aug-2024 03:09:59 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[20-Aug-2024 03:09:59 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[20-Aug-2024 03:10:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[20-Aug-2024 03:10:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[20-Aug-2024 03:10:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[20-Aug-2024 03:10:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8
+[20-Aug-2024 03:10:01 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/enaba/public_html/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Exceptions/Handler.php on line 8

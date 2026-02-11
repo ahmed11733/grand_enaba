@@ -1,0 +1,104 @@
+[03-Aug-2024 01:07:51 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/enaba/public_html/database/seeders/DatabaseSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/seeders/DatabaseSeeder.php on line 7
+[03-Aug-2024 01:08:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/enaba/public_html/database/seeders/DatabaseSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/seeders/DatabaseSeeder.php on line 7
+[03-Aug-2024 01:08:16 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/enaba/public_html/database/seeders/DatabaseSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/seeders/DatabaseSeeder.php on line 7
+[03-Aug-2024 01:08:16 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/enaba/public_html/database/seeders/DatabaseSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/seeders/DatabaseSeeder.php on line 7
+[03-Aug-2024 01:08:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/enaba/public_html/database/seeders/DatabaseSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/seeders/DatabaseSeeder.php on line 7
+[03-Aug-2024 01:08:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/enaba/public_html/database/seeders/DatabaseSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/seeders/DatabaseSeeder.php on line 7
+[03-Aug-2024 01:08:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/enaba/public_html/database/seeders/DatabaseSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/seeders/DatabaseSeeder.php on line 7
+[03-Aug-2024 01:08:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/enaba/public_html/database/seeders/DatabaseSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/seeders/DatabaseSeeder.php on line 7
+[07-Aug-2024 14:05:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/enaba/public_html/database/seeders/DatabaseSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/seeders/DatabaseSeeder.php on line 7
+[20-Aug-2024 02:59:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/enaba/public_html/database/seeders/DatabaseSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/seeders/DatabaseSeeder.php on line 7
+[20-Aug-2024 03:00:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/enaba/public_html/database/seeders/DatabaseSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/seeders/DatabaseSeeder.php on line 7
+[20-Aug-2024 03:00:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/enaba/public_html/database/seeders/DatabaseSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/seeders/DatabaseSeeder.php on line 7
+[20-Aug-2024 03:00:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/enaba/public_html/database/seeders/DatabaseSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/seeders/DatabaseSeeder.php on line 7
+[20-Aug-2024 03:00:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/enaba/public_html/database/seeders/DatabaseSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/seeders/DatabaseSeeder.php on line 7
+[20-Aug-2024 03:00:35 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/enaba/public_html/database/seeders/DatabaseSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/seeders/DatabaseSeeder.php on line 7
+[20-Aug-2024 03:00:35 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/enaba/public_html/database/seeders/DatabaseSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/seeders/DatabaseSeeder.php on line 7
+[20-Aug-2024 03:00:35 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/enaba/public_html/database/seeders/DatabaseSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/seeders/DatabaseSeeder.php on line 7
+[20-Aug-2024 03:04:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/enaba/public_html/database/seeders/DatabaseSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/seeders/DatabaseSeeder.php on line 7
+[20-Aug-2024 03:04:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/enaba/public_html/database/seeders/DatabaseSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/seeders/DatabaseSeeder.php on line 7
+[20-Aug-2024 03:09:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/enaba/public_html/database/seeders/DatabaseSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/seeders/DatabaseSeeder.php on line 7
+[20-Aug-2024 03:09:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/enaba/public_html/database/seeders/DatabaseSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/seeders/DatabaseSeeder.php on line 7
+[20-Aug-2024 03:09:51 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/enaba/public_html/database/seeders/DatabaseSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/seeders/DatabaseSeeder.php on line 7
+[20-Aug-2024 03:09:51 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/enaba/public_html/database/seeders/DatabaseSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/seeders/DatabaseSeeder.php on line 7
+[20-Aug-2024 03:09:51 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/enaba/public_html/database/seeders/DatabaseSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/seeders/DatabaseSeeder.php on line 7
+[20-Aug-2024 03:09:51 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/enaba/public_html/database/seeders/DatabaseSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/seeders/DatabaseSeeder.php on line 7
+[03-Mar-2025 12:21:41 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/enaba/public_html/database/seeders/DatabaseSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/seeders/DatabaseSeeder.php on line 7

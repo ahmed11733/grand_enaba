@@ -1,0 +1,4 @@
+[07-Aug-2024 14:05:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/enaba/public_html/app/Http/Controllers/Api/V100/Setting/GetSettings.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Controllers/Api/V100/Setting/GetSettings.php on line 14

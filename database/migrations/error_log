@@ -1,0 +1,184 @@
+[03-Aug-2024 01:07:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2023_05_08_080902_create_settings_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2023_05_08_080902_create_settings_table.php on line 7
+[03-Aug-2024 01:08:13 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2023_05_08_080902_create_settings_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2023_05_08_080902_create_settings_table.php on line 7
+[03-Aug-2024 01:08:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2023_05_08_080902_create_settings_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2023_05_08_080902_create_settings_table.php on line 7
+[03-Aug-2024 01:08:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2023_05_08_080902_create_settings_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2023_05_08_080902_create_settings_table.php on line 7
+[03-Aug-2024 01:08:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2023_05_08_080902_create_settings_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2023_05_08_080902_create_settings_table.php on line 7
+[03-Aug-2024 01:08:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2023_05_08_080902_create_settings_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2023_05_08_080902_create_settings_table.php on line 7
+[03-Aug-2024 01:08:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2023_05_08_080902_create_settings_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2023_05_08_080902_create_settings_table.php on line 7
+[03-Aug-2024 01:08:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2023_05_08_080902_create_settings_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2023_05_08_080902_create_settings_table.php on line 7
+[07-Aug-2024 14:05:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2014_10_12_000000_create_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2014_10_12_000000_create_users_table.php on line 7
+[07-Aug-2024 14:05:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2019_12_14_000001_create_personal_access_tokens_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2019_12_14_000001_create_personal_access_tokens_table.php on line 7
+[07-Aug-2024 14:05:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2023_05_07_134932_create_replacements_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2023_05_07_134932_create_replacements_table.php on line 7
+[07-Aug-2024 14:05:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2014_10_12_100000_create_password_resets_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2014_10_12_100000_create_password_resets_table.php on line 7
+[07-Aug-2024 14:05:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2019_08_19_000000_create_failed_jobs_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2019_08_19_000000_create_failed_jobs_table.php on line 7
+[20-Aug-2024 03:00:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2014_10_12_000000_create_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2014_10_12_000000_create_users_table.php on line 7
+[20-Aug-2024 03:00:49 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2014_10_12_000000_create_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2014_10_12_000000_create_users_table.php on line 7
+[20-Aug-2024 03:00:49 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2014_10_12_000000_create_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2014_10_12_000000_create_users_table.php on line 7
+[20-Aug-2024 03:00:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2014_10_12_000000_create_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2014_10_12_000000_create_users_table.php on line 7
+[20-Aug-2024 03:00:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2014_10_12_000000_create_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2014_10_12_000000_create_users_table.php on line 7
+[20-Aug-2024 03:00:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2014_10_12_000000_create_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2014_10_12_000000_create_users_table.php on line 7
+[20-Aug-2024 03:00:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2014_10_12_000000_create_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2014_10_12_000000_create_users_table.php on line 7
+[20-Aug-2024 03:04:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2014_10_12_000000_create_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2014_10_12_000000_create_users_table.php on line 7
+[20-Aug-2024 03:04:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2014_10_12_000000_create_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2014_10_12_000000_create_users_table.php on line 7
+[20-Aug-2024 03:09:49 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2014_10_12_000000_create_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2014_10_12_000000_create_users_table.php on line 7
+[20-Aug-2024 03:09:49 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2014_10_12_000000_create_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2014_10_12_000000_create_users_table.php on line 7
+[20-Aug-2024 03:09:49 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2014_10_12_000000_create_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2014_10_12_000000_create_users_table.php on line 7
+[20-Aug-2024 03:09:49 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2014_10_12_000000_create_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2014_10_12_000000_create_users_table.php on line 7
+[20-Aug-2024 03:09:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2014_10_12_000000_create_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2014_10_12_000000_create_users_table.php on line 7
+[20-Aug-2024 03:09:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2014_10_12_000000_create_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2014_10_12_000000_create_users_table.php on line 7
+[03-Mar-2025 12:21:03 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2014_10_12_000000_create_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2014_10_12_000000_create_users_table.php on line 7
+[03-Mar-2025 12:21:04 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2014_10_12_100000_create_password_resets_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2014_10_12_100000_create_password_resets_table.php on line 7
+[03-Mar-2025 12:21:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2019_08_19_000000_create_failed_jobs_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2019_08_19_000000_create_failed_jobs_table.php on line 7
+[03-Mar-2025 12:21:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2019_12_14_000001_create_personal_access_tokens_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2019_12_14_000001_create_personal_access_tokens_table.php on line 7
+[03-Mar-2025 12:21:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2023_05_07_134932_create_replacements_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2023_05_07_134932_create_replacements_table.php on line 7
+[03-Mar-2025 12:21:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2023_05_08_060744_create_rates_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2023_05_08_060744_create_rates_table.php on line 7
+[03-Mar-2025 12:21:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2023_05_08_061050_create_contact_us_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2023_05_08_061050_create_contact_us_table.php on line 7
+[03-Mar-2025 12:21:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2023_05_08_061807_create_hub_files_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2023_05_08_061807_create_hub_files_table.php on line 7
+[03-Mar-2025 12:21:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2023_05_08_080902_create_settings_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2023_05_08_080902_create_settings_table.php on line 7
+[03-Mar-2025 12:21:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2023_05_08_104935_create_verification_codes_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2023_05_08_104935_create_verification_codes_table.php on line 7
+[03-Mar-2025 12:21:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2023_05_09_113733_create_conversations_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2023_05_09_113733_create_conversations_table.php on line 7
+[03-Mar-2025 12:21:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2023_05_09_113943_create_messages_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2023_05_09_113943_create_messages_table.php on line 7
+[03-Mar-2025 12:21:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2023_05_14_105139_create_wallet_histories_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2023_05_14_105139_create_wallet_histories_table.php on line 7
+[03-Mar-2025 12:21:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2023_05_16_112814_create_notifications_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2023_05_16_112814_create_notifications_table.php on line 7
+[03-Mar-2025 12:21:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2023_05_16_130531_create_replacement_statuses_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2023_05_16_130531_create_replacement_statuses_table.php on line 7
+[03-Mar-2025 12:21:39 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2023_05_24_064230_create_app_settings_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2023_05_24_064230_create_app_settings_table.php on line 7
+[03-Mar-2025 12:21:39 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2023_06_01_091829_create_permission_tables.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2023_06_01_091829_create_permission_tables.php on line 8
+[03-Mar-2025 12:21:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/enaba/public_html/database/migrations/2023_06_06_141653_create_wallet_histories_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/database/migrations/2023_06_06_141653_create_wallet_histories_table.php on line 7

@@ -1,0 +1,8 @@
+[07-Aug-2024 14:05:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/enaba/public_html/app/Http/Controllers/Api/V100/User/HomeController.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Controllers/Api/V100/User/HomeController.php on line 13
+[07-Aug-2024 14:05:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/enaba/public_html/app/Http/Controllers/Api/V100/User/ProfileController.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Controllers/Api/V100/User/ProfileController.php on line 14

@@ -1,0 +1,120 @@
+[03-Aug-2024 01:08:16 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Routing\Controller" not found in /home/enaba/public_html/app/Http/Controllers/Controller.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Controllers/Controller.php on line 10
+[03-Aug-2024 01:08:16 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/enaba/public_html/app/Http/Controllers/ReplacementController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Controllers/ReplacementController.php on line 7
+[03-Aug-2024 01:08:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Routing\Controller" not found in /home/enaba/public_html/app/Http/Controllers/Controller.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Controllers/Controller.php on line 10
+[03-Aug-2024 01:08:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Routing\Controller" not found in /home/enaba/public_html/app/Http/Controllers/Controller.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Controllers/Controller.php on line 10
+[03-Aug-2024 01:08:24 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/enaba/public_html/app/Http/Controllers/ReplacementController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Controllers/ReplacementController.php on line 7
+[03-Aug-2024 01:08:24 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/enaba/public_html/app/Http/Controllers/ReplacementController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Controllers/ReplacementController.php on line 7
+[03-Aug-2024 01:08:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Routing\Controller" not found in /home/enaba/public_html/app/Http/Controllers/Controller.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Controllers/Controller.php on line 10
+[03-Aug-2024 01:08:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Routing\Controller" not found in /home/enaba/public_html/app/Http/Controllers/Controller.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Controllers/Controller.php on line 10
+[03-Aug-2024 01:08:24 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/enaba/public_html/app/Http/Controllers/ReplacementController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Controllers/ReplacementController.php on line 7
+[03-Aug-2024 01:08:24 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/enaba/public_html/app/Http/Controllers/ReplacementController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Controllers/ReplacementController.php on line 7
+[03-Aug-2024 01:08:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Routing\Controller" not found in /home/enaba/public_html/app/Http/Controllers/Controller.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Controllers/Controller.php on line 10
+[03-Aug-2024 01:08:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Routing\Controller" not found in /home/enaba/public_html/app/Http/Controllers/Controller.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Controllers/Controller.php on line 10
+[03-Aug-2024 01:08:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/enaba/public_html/app/Http/Controllers/ReplacementController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Controllers/ReplacementController.php on line 7
+[03-Aug-2024 01:08:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/enaba/public_html/app/Http/Controllers/ReplacementController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Controllers/ReplacementController.php on line 7
+[07-Aug-2024 14:05:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Routing\Controller" not found in /home/enaba/public_html/app/Http/Controllers/Controller.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Controllers/Controller.php on line 10
+[07-Aug-2024 14:05:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/enaba/public_html/app/Http/Controllers/ReplacementController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Controllers/ReplacementController.php on line 7
+[20-Aug-2024 03:00:29 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/enaba/public_html/app/Http/Controllers/ReplacementController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Controllers/ReplacementController.php on line 7
+[20-Aug-2024 03:00:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Routing\Controller" not found in /home/enaba/public_html/app/Http/Controllers/Controller.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Controllers/Controller.php on line 10
+[20-Aug-2024 03:00:51 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/enaba/public_html/app/Http/Controllers/ReplacementController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Controllers/ReplacementController.php on line 7
+[20-Aug-2024 03:00:51 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/enaba/public_html/app/Http/Controllers/ReplacementController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Controllers/ReplacementController.php on line 7
+[20-Aug-2024 03:00:51 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Routing\Controller" not found in /home/enaba/public_html/app/Http/Controllers/Controller.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Controllers/Controller.php on line 10
+[20-Aug-2024 03:00:51 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Routing\Controller" not found in /home/enaba/public_html/app/Http/Controllers/Controller.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Controllers/Controller.php on line 10
+[20-Aug-2024 03:00:51 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/enaba/public_html/app/Http/Controllers/ReplacementController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Controllers/ReplacementController.php on line 7
+[20-Aug-2024 03:00:51 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/enaba/public_html/app/Http/Controllers/ReplacementController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Controllers/ReplacementController.php on line 7
+[20-Aug-2024 03:00:51 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Routing\Controller" not found in /home/enaba/public_html/app/Http/Controllers/Controller.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Controllers/Controller.php on line 10
+[20-Aug-2024 03:00:51 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Routing\Controller" not found in /home/enaba/public_html/app/Http/Controllers/Controller.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Controllers/Controller.php on line 10
+[20-Aug-2024 03:00:51 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/enaba/public_html/app/Http/Controllers/ReplacementController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Controllers/ReplacementController.php on line 7
+[20-Aug-2024 03:00:51 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Routing\Controller" not found in /home/enaba/public_html/app/Http/Controllers/Controller.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Controllers/Controller.php on line 10
+[20-Aug-2024 03:00:51 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/enaba/public_html/app/Http/Controllers/ReplacementController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Controllers/ReplacementController.php on line 7
+[20-Aug-2024 03:00:51 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Routing\Controller" not found in /home/enaba/public_html/app/Http/Controllers/Controller.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Http/Controllers/Controller.php on line 10

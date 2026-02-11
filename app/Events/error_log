@@ -1,0 +1,528 @@
+[03-Aug-2024 01:07:22 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[03-Aug-2024 01:07:23 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[03-Aug-2024 01:07:23 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[03-Aug-2024 01:08:14 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[03-Aug-2024 01:08:14 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[03-Aug-2024 01:08:14 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[03-Aug-2024 01:08:21 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[03-Aug-2024 01:08:21 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[03-Aug-2024 01:08:21 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[03-Aug-2024 01:08:21 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[03-Aug-2024 01:08:21 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[03-Aug-2024 01:08:21 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[03-Aug-2024 01:08:21 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[03-Aug-2024 01:08:21 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[03-Aug-2024 01:08:21 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[03-Aug-2024 01:08:21 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[03-Aug-2024 01:08:21 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[03-Aug-2024 01:08:21 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[03-Aug-2024 01:08:21 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[03-Aug-2024 01:08:21 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[03-Aug-2024 01:08:21 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[03-Aug-2024 01:08:21 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[03-Aug-2024 01:08:22 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[03-Aug-2024 01:08:22 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[20-Aug-2024 02:59:43 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[20-Aug-2024 02:59:45 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[20-Aug-2024 02:59:46 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[20-Aug-2024 03:00:27 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[20-Aug-2024 03:00:27 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[20-Aug-2024 03:00:27 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[20-Aug-2024 03:00:44 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[20-Aug-2024 03:00:44 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[20-Aug-2024 03:00:44 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[20-Aug-2024 03:00:44 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[20-Aug-2024 03:00:44 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[20-Aug-2024 03:00:44 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[20-Aug-2024 03:00:44 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[20-Aug-2024 03:00:44 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[20-Aug-2024 03:00:45 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[20-Aug-2024 03:00:45 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[20-Aug-2024 03:00:45 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[20-Aug-2024 03:00:45 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[20-Aug-2024 03:00:45 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[20-Aug-2024 03:00:45 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[20-Aug-2024 03:00:45 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[20-Aug-2024 03:00:45 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[20-Aug-2024 03:00:45 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[20-Aug-2024 03:00:45 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[20-Aug-2024 03:04:28 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[20-Aug-2024 03:04:28 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[20-Aug-2024 03:04:28 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[20-Aug-2024 03:09:53 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[20-Aug-2024 03:09:53 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[20-Aug-2024 03:09:53 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[20-Aug-2024 03:09:53 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[20-Aug-2024 03:09:53 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[20-Aug-2024 03:09:53 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[20-Aug-2024 03:09:53 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[20-Aug-2024 03:09:53 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[20-Aug-2024 03:09:53 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[20-Aug-2024 03:09:54 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[20-Aug-2024 03:09:54 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[20-Aug-2024 03:09:54 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[20-Aug-2024 03:09:54 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[20-Aug-2024 03:09:54 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[20-Aug-2024 03:09:54 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[20-Aug-2024 03:09:54 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[20-Aug-2024 03:09:54 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[20-Aug-2024 03:09:54 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[20-Aug-2024 03:09:54 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[20-Aug-2024 03:09:54 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[20-Aug-2024 03:09:54 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[20-Aug-2024 03:09:54 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[20-Aug-2024 03:09:54 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[20-Aug-2024 03:09:54 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[20-Aug-2024 03:09:54 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[20-Aug-2024 03:09:54 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[20-Aug-2024 03:09:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[20-Aug-2024 03:09:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[20-Aug-2024 03:09:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[20-Aug-2024 03:09:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[20-Aug-2024 03:09:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[20-Aug-2024 03:09:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[20-Aug-2024 03:09:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[20-Aug-2024 03:09:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[20-Aug-2024 03:09:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[20-Aug-2024 03:09:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[20-Aug-2024 03:09:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[20-Aug-2024 03:09:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[20-Aug-2024 03:09:56 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[20-Aug-2024 03:09:56 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[20-Aug-2024 03:09:56 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[20-Aug-2024 03:09:56 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[20-Aug-2024 03:09:56 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[20-Aug-2024 03:09:56 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[20-Aug-2024 03:09:56 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[20-Aug-2024 03:09:56 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[20-Aug-2024 03:09:56 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[20-Aug-2024 03:09:56 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[20-Aug-2024 03:09:57 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[20-Aug-2024 03:09:57 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[20-Aug-2024 03:09:57 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[20-Aug-2024 03:09:57 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[20-Aug-2024 03:09:57 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[20-Aug-2024 03:09:57 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[20-Aug-2024 03:09:57 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[20-Aug-2024 03:09:57 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[20-Aug-2024 03:09:57 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[20-Aug-2024 03:09:57 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[20-Aug-2024 03:09:57 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[20-Aug-2024 03:09:58 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[20-Aug-2024 03:09:58 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[20-Aug-2024 03:09:58 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[20-Aug-2024 03:09:58 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[20-Aug-2024 03:09:58 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[20-Aug-2024 03:09:58 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[20-Aug-2024 03:09:58 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[20-Aug-2024 03:09:58 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[20-Aug-2024 03:09:58 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[20-Aug-2024 03:09:58 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[20-Aug-2024 03:09:59 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[20-Aug-2024 03:09:59 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[20-Aug-2024 03:09:59 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[20-Aug-2024 03:09:59 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[20-Aug-2024 03:09:59 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[20-Aug-2024 03:09:59 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/SendMessageEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/SendMessageEvent.php on line 13
+[20-Aug-2024 03:09:59 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[20-Aug-2024 03:09:59 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[20-Aug-2024 03:10:00 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/MyMessagesEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/MyMessagesEvent.php on line 13
+[20-Aug-2024 03:10:00 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[20-Aug-2024 03:10:00 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
+[20-Aug-2024 03:10:00 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Broadcasting\ShouldBroadcast" not found in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/enaba/public_html/app/Events/ChangeReplacementStatusEvent.php on line 13
